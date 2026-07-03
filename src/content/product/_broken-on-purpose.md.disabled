@@ -1,0 +1,12 @@
+---
+caption: "Broken On Purpose"
+category: welding-apparel
+subcategory: cold-protection
+image: ./winter-thermal-glove.jpg
+featured: false
+---
+DELIBERATELY-BROKEN CONTENT FIXTURE — kept inert (`.disabled` suffix so the
+`**/*.md` glob loader ignores it during normal builds). It violates superRefine
+rule (b): welding-apparel has NO subcategories, so supplying one MUST fail the
+build. scripts/prove-failsafe.mjs activates this for the negative run only, then
+always restores the `.disabled` suffix. See Plan 03 / SCAF-05.

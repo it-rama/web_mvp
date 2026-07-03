@@ -1,0 +1,10 @@
+---
+// src/pages/products/index.astro
+import { getCollection } from 'astro:content';
+const products = await getCollection('product');
+---
+<ul>
+  {products.map((p) => (
+    <li><a href={`/products/${p.id}`}>{p.data.caption}</a></li>
+  ))}
+</ul>

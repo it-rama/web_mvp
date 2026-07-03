@@ -1,0 +1,4 @@
+# Tina media root (D-04, IMG-02). Uploads land here (under src/) so they resolve
+# through Astro's image() pipeline and optimize to AVIF+WebP rather than shipping
+# raw from public/. This placeholder keeps the empty dir tracked until the first
+# operator upload lands a real binary here (Task 1 checkpoint).

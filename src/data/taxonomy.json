@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "id": "gloves",
+      "label": "Gloves",
+      "subcategories": [
+        {
+          "id": "cold-protection",
+          "label": "Cold Protection"
+        },
+        {
+          "id": "heat-resistant",
+          "label": "Heat Resistant"
+        },
+        {
+          "id": "welders",
+          "label": "Welders"
+        },
+        {
+          "id": "all-leather-gloves",
+          "label": "All Leather Gloves"
+        },
+        {
+          "id": "cut-resistant",
+          "label": "Cut Resistant"
+        }
+      ]
+    },
+    {
+      "id": "welding-apparel",
+      "label": "Welding Apparel",
+      "subcategories": []
+    },
+    {
+      "id": "workwear",
+      "label": "Workwear",
+      "subcategories": [
+        {
+          "id": "basic",
+          "label": "Basic"
+        },
+        {
+          "id": "high-visibility",
+          "label": "High Visibility"
+        }
+      ]
+    }
+  ]
+}

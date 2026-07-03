@@ -1,0 +1,26 @@
+---
+// src/pages/products/[slug].astro
+// Route identity comes from the entry `id` (filename), NOT an authored slug.
+import { getCollection, render } from 'astro:content';
+import { Picture } from 'astro:assets';
+
+export async function getStaticPaths() {
+  const products = await getCollection('product');
+  return products.map((p) => ({ params: { slug: p.id }, props: { product: p } }));
+}
+
+const { product } = Astro.props;
+const { Content } = await render(product);
+---
+<h1>{product.data.caption}</h1>
+<Picture
+  src={product.data.image}
+  formats={['avif', 'webp']}
+  widths={[400, 800, 1200]}
+  sizes="(max-width: 800px) 100vw, 1200px"
+  alt={product.data.caption}
+/>
+<p>category: {product.data.category}</p>
+<p>subcategory: {product.data.subcategory ?? '(none)'}</p>
+<p>featured: {String(product.data.featured)}</p>
+<Content />
